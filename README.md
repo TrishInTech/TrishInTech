@@ -1,6 +1,7 @@
-<h2>Hi, I'm Patricia! <br/><a href="https://github.com/TrishInTech"> Frontend Software Developer</a></h2>
+<h2>Hi, I'm Patricia! <br/> <br/>
+  <a href="https://github.com/TrishInTech"> Frontend Software Developer</a></h2>
 
-<h3>Software Development Projects</h3>
+<h3>:computer: Software Development Projects:</h3>
 
 <b>HTML & CSS</b> <br>
   - [Landing Page](https://github.com/TrishInTech/LandingPage)
